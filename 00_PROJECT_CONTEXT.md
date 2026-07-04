@@ -12,7 +12,7 @@ Notebook 1
 ✓ Data Preparation
 
 Notebook 2
-Training
+✓ Training
 
 Notebook 3
 Validation
